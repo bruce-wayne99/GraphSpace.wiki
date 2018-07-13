@@ -1,8 +1,16 @@
 ## Adding comments and replying to comments in real time
-- In the below gif two users communicate via comments in real time.
 - For creating comment at beginning I created a separate panel named **Add comment** where the user selects the part of the graph on which he wants to comment and writes a comment message and clicks **submit** button.
-- Replies to old comments and new comments appears in the **View comments** panel in real time. 
-- A bit of zooming is necessary to view the gif properly. Please suggest necessary changes in the UI and other improvements which could me made.
+- Replying and newly added comments can be viewed in the **View comments** panel in real-time.
 
 
 ![GIF](https://github.com/bruce-wayne99/GraphSpace-gifs/blob/master/Adding-replying.gif)
+
+## Editing, deleting and resolving comments in real time
+- There is an icon provided in the top-right corner for each comment.
+- Clicking on that icon provides possible options for each user based on permissions.
+- For now, permissions are as follows:
+    1. People who create comments would be the only one able to edit them.
+    2. People who create comments would be the only one able to resolve them.
+    3. People who create comments would be the only one able to delete them.
+- Also deleting the top comment in a comment thread would delete the entire thread.
+- The following are gif's of the implementation:
