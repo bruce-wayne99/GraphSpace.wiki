@@ -13,4 +13,10 @@
     2. People who create comments would be the only one able to resolve them.
     3. People who create comments would be the only one able to delete them.
 - Also deleting the top comment in a comment thread would delete the entire thread.
-- The following are gif's of the implementation:
+- The following are gifs of the implementation:
+**Editing comments**
+![Editing](https://github.com/bruce-wayne99/GraphSpace-gifs/blob/master/editing.gif)
+**Deleting comments**
+![Deleting](https://github.com/bruce-wayne99/GraphSpace-gifs/blob/master/deleting.gif)
+**Resolving comments**
+![Resolving](https://github.com/bruce-wayne99/GraphSpace-gifs/blob/master/resolve.gif)
