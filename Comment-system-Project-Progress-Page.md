@@ -34,7 +34,7 @@ Every graph has a tab named `Graph Visualization`, on opening this tab we can se
 On clicking this button, the user will be redirected to a separate panel consisting of a `Comment box` where the user can select the part of the graph he/she wants to comment on and type the comment message in the space provided and click on the `Submit` button to create a comment.
 
 The gif below shows an example of `Adding a new comment` to the graph.
-![Add Comment Graph](_static/gifs/comments/gs-screenshot-adding-comments.gif)
+![Add Comment Graph](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-adding-comments.gif)
 
 **Permissions**
 1) Any user having permission to access the graph can add a comment on the graph.
