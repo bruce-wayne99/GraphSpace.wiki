@@ -1,27 +1,17 @@
-## Adding comments and replying to comments in real time
-- For creating comment at beginning I created a separate panel named **Add comment** where the user selects the part of the graph on which he wants to comment and writes a comment message and clicks **submit** button.
-- Replying and newly added comments can be viewed in the **View comments** panel in real-time.
+## Adding a comment on graph components
+- For creating comment on a node/edge etc the user has to click on a button named **Add comment** present in the side panel of that graph. 
+####IMG
+- On clicking this button, the user will be shown a separate panel consisting of a **Comment box** where the user can select the part of the graph he/she wants to comment on and type the comment message in the space provided and click on the **submit** button.
+####GIF
 
+## Viewing added comments on graph components
+- For viewing comments related to the graph, the user has to click on a button named **View comments** present in the side panel of that graph.
+####IMG
+- On clicking **View comments** button the user will be shown a separate panel where all the comments under that graph are listed on.
+####GIF
 
-![GIF](https://github.com/bruce-wayne99/GraphSpace-gifs/blob/master/Adding-replying.gif)
-
-## Editing, deleting and resolving comments in real time
-- There is an icon provided in the top-right corner for each comment.
-- Clicking on that icon provides possible options for each user based on permissions.
-- For now, permissions are as follows:
-    1. People who create comments would be the only one able to edit them.
-    2. People who create comments would be the only one able to resolve them.
-    3. People who create comments would be the only one able to delete them.
-- Also deleting the top comment in a comment thread would delete the entire thread.
-- The following are gifs of the implementation:
-
-**Editing comments**
-![Editing](https://github.com/bruce-wayne99/GraphSpace-gifs/blob/master/editing.gif)
-
-
-**Deleting comments**
-![Deleting](https://github.com/bruce-wayne99/GraphSpace-gifs/blob/master/deleting.gif)
-
-
-**Resolving comments**
-![Resolving](https://github.com/bruce-wayne99/GraphSpace-gifs/blob/master/resolve.gif)
+## Replying to already added comments on graph components.
+- For replying to comments the user has to click on the space showing **Reply..** to each comment.
+- Then he has to enter the reply message and click on the button named **Reply**.
+- The user has to click on **Cancel** button if he/she wants to discard the reply.
+####GIF
