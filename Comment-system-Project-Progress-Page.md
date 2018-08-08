@@ -29,7 +29,7 @@ The following features are available in the Comment system functionality:
 
 Every graph has a tab named `Graph Visualization`, on opening this tab we can see a side panel on the right side of the graph. To add a comment we have to click on the `Add comment` button as shown in the image:
 
-![Graph Visualization Tab](_static/images/graph-page/comments/gs-screenshot-visualization-tab.png)
+![Graph Visualization Tab](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/images/graph-page/comments/gs-screenshot-visualization-tab.png)
 
 On clicking this button, the user will be redirected to a separate panel consisting of a `Comment box` where the user can select the part of the graph he/she wants to comment on and type the comment message in the space provided and click on the `Submit` button to create a comment.
 
@@ -46,12 +46,12 @@ The gif below shows an example of `Adding a new comment` to the graph.
 2) If there are many comments associated with a graph, it would be difficult for the user to scroll down to see the list of all comments. **Pagination** functionality has been added to display atmost 3 comments per page.
 3) To view the comment we have to click on the `View comments` button as shown in the image:
 
-![Graph Visualization Tab](_static/images/graph-page/comments/gs-screenshot-visualization-tab.png)
+![Graph Visualization Tab](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/images/graph-page/comments/gs-screenshot-visualization-tab.png)
 
 On clicking this button, the user will be redirected to a separate panel where all the comments under the graph are listed down.
 
 The gif below shows an example of `Viewing comments` of a graph.
-![View Comments Graph](_static/gifs/comments/gs-screenshot-viewing-comments.gif)
+![View Comments Graph](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-viewing-comments.gif)
 
 **Permissions**
 1) Any user having permission to access the graph can view comments of that graph.
@@ -61,7 +61,7 @@ The gif below shows an example of `Viewing comments` of a graph.
 1) For replying to a specific comment user has to click on the space provided below for a `Comment` showing `Reply..`.
 2) Then the user has to enter the reply message and click on the `Reply` button. The user has to click on `Cancel` button if he/she wants to discard the reply.
 
-![Reply Comment Gif](_static/gifs/comments/gs-screenshot-replying-to-comments.gif)
+![Reply Comment Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-replying-to-comments.gif)
 
 **Permissions**
 1) Any user having permission to access the graph can add a comment on the graph.
@@ -71,13 +71,13 @@ The gif below shows an example of `Viewing comments` of a graph.
 
 Since comment-system provides real-time experience using `Web-sockets` the following gifs demonstrate the real-time functionality of adding comments and replying to comments.
 
-![Real Time Experience Add Reply Gif](_static/gifs/comments/gs-screenshot-real-time-experience-of-add-and-reply-to-comments.gif)
+![Real Time Experience Add Reply Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-real-time-experience-of-add-and-reply-to-comments.gif)
 
 ## Editing comments
 
 User can edit comment messages by clicking on the `icon` present in the top-right corner of the comment box and clicking on `Edit` option. After that the user can enter the new message and click on `Edit` button to update the comment message.
 
-![Edit Comment Gif](_static/gifs/comments/gs-screenshot-editing-comments.gif)
+![Edit Comment Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-editing-comments.gif)
 
 **Permissions**
 1)  Only the creator of the comment can edit the comment message.
@@ -87,7 +87,7 @@ User can edit comment messages by clicking on the `icon` present in the top-righ
 1) User can resolve comments by clicking on the `icon` present in the top-right corner of the comment box and clicking on `Resolve` option. After that the comments would be resolved and replies to that comment are **disabled**.
 2) Only the **top most** comment in a comment thread can be resolved and the other comments in the thread(replies to top most comment) cannot be resolved.
 
-![Resolve Comment Gif](_static/gifs/comments/gs-screenshot-resolving-comments.gif)
+![Resolve Comment Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-resolving-comments.gif)
 
 **Permissions**
 1)  Only the creator of the comment can resolve the comment.
@@ -97,7 +97,7 @@ User can edit comment messages by clicking on the `icon` present in the top-righ
 1) User can delete comments/replies by clicking on the `icon` present in the top-right corner of the comment/reply box and clicking on `Delete` option.
 2) After a `Delete operation` the comment/reply will be **permanently lost** and cannot be retrieved.
 
-![Delete Comment Gif](_static/gifs/comments/gs-screenshot-deleting-comments.gif)
+![Delete Comment Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-deleting-comments.gif)
 
 **Permissions**
 1)  Only the creator of the comment/reply can delete the comment/reply.
@@ -107,7 +107,7 @@ User can edit comment messages by clicking on the `icon` present in the top-righ
 1) User can re-open comments by clicking on the icon present in the top-right corner of the comment box and clicking on `Re-open` option.
 2) Only the **resolved comments** can be re-opened and replies are again allowed on re-opened comments.
 
-![Re-open Comment Gif](_static/gifs/comments/gs-screenshot-re-opening-resolved-comments.gif)
+![Re-open Comment Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-re-opening-resolved-comments.gif)
 
 **Permissions**
 1) Any user having permission to access the graph can re-open a comment.
@@ -116,14 +116,14 @@ User can edit comment messages by clicking on the `icon` present in the top-righ
 
 All the real-time functionality involving editing, resolving, deleting and re-opening the comments is demonstrated in the gif below.
 
-![Real Time Experience Edit Resolve Reopen Delete Gif](_static/gifs/comments/gs-screenshot-real-time-experience-of-edit-resolve-reopen-and-delete-comments.gif)
+![Real Time Experience Edit Resolve Reopen Delete Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-real-time-experience-of-edit-resolve-reopen-and-delete-comments.gif)
 
 ## Displaying comments associated with selected graph
 
 1) User has the ability to filter comments to view only the comments related to a graph by clicking on the radio button `View comments related to selected graph`.
 2) User has to select the part of the graph on which he wishes to view the comments and the comments related to that part of the graph are listed down.
 
-![Display Comments on Selected Graph Gif](_static/gifs/comments/gs-screenshot-displaying-comments-associated-with-selected-graph.gif)
+![Display Comments on Selected Graph Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-displaying-comments-associated-with-selected-graph.gif)
 
 **Permissions**
 1) Any user having permission to access the graph can use this feature. 
@@ -134,7 +134,7 @@ All the real-time functionality involving editing, resolving, deleting and re-op
 1) User can view the part of the graph a comment is associated with, this can be done by `hovering` over a comment box.
 2) On hovering over a comment the part of the graph related to that comment is **highlighted**.
 
-![Highlight Graph Gif](_static/gifs/comments/gs-screenshot-highlighting-subgraph-associated-with-a-comment.gif)
+![Highlight Graph Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-highlighting-subgraph-associated-with-a-comment.gif)
 
 **Permissions**
 1) Any user having permission to access the graph can use this feature. 
@@ -145,7 +145,7 @@ All the real-time functionality involving editing, resolving, deleting and re-op
 1) Similar to **bookmarks** in browsers sometimes a user might want to **pin** comments and visit or deal with them again later.
 2) For pinning comments user has to click on the `icon` present in the top-right corner of the comment box and click on `Pin` option.
 
-![Pin Comment Gif](_static/gifs/comments/gs-screenshot-pinning-comments.gif)
+![Pin Comment Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-pinning-comments.gif)
 
 **Permissions**
 1) Any user having permission to access the graph can pin comments.
@@ -155,7 +155,7 @@ All the real-time functionality involving editing, resolving, deleting and re-op
 
 1) After pinning comments a user can see the list of all pinned comments by clicking on the radio button named `View pinned comments` which will display the list of all pinned comments.
 
-![View Pinned Comments Gif](_static/gifs/comments/gs-screenshot-viewing-pinned-comments.gif)
+![View Pinned Comments Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-viewing-pinned-comments.gif)
 
 **Permissions**
 1) Any user having permission to access the graph can view his/her pinned comments.
@@ -166,7 +166,7 @@ All the real-time functionality involving editing, resolving, deleting and re-op
 1) A user can unpin a comment by clicking on the `icon` present in the top-right corner of the comment box and click on `Unpin` option.
 2) On clicking this option the comment will be removed from the list of pinned comments.
 
-![Unpin Comment Gif](_static/gifs/comments/gs-screenshot-unpin-pinned-comments.gif)
+![Unpin Comment Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-unpin-pinned-comments.gif)
 
 **Permissions**
 1) Any user having permission to access the graph can unpin his/her pinned comments.
@@ -177,7 +177,7 @@ All the real-time functionality involving editing, resolving, deleting and re-op
 1) A user can may want to see resolved or ignore them sometimes.
 2) **Toggling** over the button named `Include resolved comments` in current page will help in including and ignoring the resolved comments on that particular page.
 
-![Toggle feature Resolved Gif](_static/gifs/comments/gs-screenshot-toggle-feature-to-view-resolved-comments.gif)
+![Toggle feature Resolved Gif](https://github.com/bruce-wayne99/graphspace-manual/blob/comment-system/docs/_static/gifs/comments/gs-screenshot-toggle-feature-to-view-resolved-comments.gif)
 
 **Permissions**
 1) Any user having permission to access the graph to access this feature.
