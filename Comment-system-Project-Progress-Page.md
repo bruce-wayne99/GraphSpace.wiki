@@ -15,3 +15,29 @@
 - Then he has to enter the reply message and click on the button named **Reply**.
 - The user has to click on **Cancel** button if he/she wants to discard the reply.
 ####GIF
+
+## Real-time experience on functionality added till now.
+- Since comment-system provides real-time experience using **Web-sockets** the following gifs are added to demonstrate the real-time functionality of adding comments and replying to comments.
+####GIF
+
+## Editing comment messages.
+- User can edit comment messages by clicking on the icon present in the top-right corner of the comment box and clicking on **Edit** button. After that the user can enter the new message and click on **Edit** button.
+####GIF
+
+## Resolving comment messages.
+- User can resolve comments by clicking on the icon present in the top-right corner of the comment box and clicking on **Resolve** button. After that the comments would be resolved and replies to that comment is disabled.
+- Only the **topmost** comment in a comment thread can be resolved and the other comments in the thread(replies to topmost comment) cannot be resolved.
+####GIF
+
+## Deleting comment messages.
+- User can delete comments by clicking on the icon present in the top-right corner of the comment box and clicking on **Delete** button.
+- After a delete operation the comment will be permanently lost and cannot be retrieved.
+####GIF
+
+## Re-opening comment messages.
+- User can re-open comments by clicking on the icon present in the top-right corner of the comment box and clicking on **Re-open** button.
+- Only the resolved comments can be re-opened and replies are allowed on re-opened comments.
+####GIF
+
+## Real-time experience on functionality added till now.
+- All the real-time functionality involving editing, resolving, deleting and re-opening the comments is demonstrated in this gif.
