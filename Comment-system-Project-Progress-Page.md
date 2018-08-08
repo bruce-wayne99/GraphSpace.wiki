@@ -41,3 +41,39 @@
 
 ## Real-time experience on functionality added till now.
 - All the real-time functionality involving editing, resolving, deleting and re-opening the comments is demonstrated in this gif.
+####GIF
+
+## Comment visualization: displaying comments associated with a graph component.
+- A graph component can be basically a node (or) an edge (or) a subgraph of the entire graph. A user can comment on all these parts of a graph and also enter replies to these comments.
+- User has the ability to filter comments to view only the comments related to a graph by clicking on the radio button **View comments related to selected graph**.
+- User has to select the part of the graph on which he wishes to view the comments. Then on clicking the radio button only the comments related to that part of the graph are listed down.
+####GIF
+
+## Comment visualization: highlighting subgraph associated with a comment.
+- User can view the part of the graph a comment is associated with. This can be done by **hovering** over a comment.
+- On hovering over a comment the part of the graph related to that comment is highlighted.
+#####GIF
+
+## Pinning comments
+- Similar to **bookmarks** in browsers sometimes a user might want to **pin** comments and visit them again later.
+- For **pinning** comments user has to click on the icon present in the top-right corner of the comment box and click on **Pin** button.
+#####GIF
+
+## Viewing pinned comments
+- After pinning comments a user can see the list of all pinned comments by clicking on the radio button named **View pinned comments** which will display the list of all pinned comments.
+######GIF
+
+## Unpin pinned comments
+- A user can unpin a comment by clicking on the icon present in the top-right corner of the comment box and click on **Unpin** button.
+- On clicking this button the comment will be removed from the list of pinned comments.
+######GIF
+
+## Pagination
+- If there are many comments associated with a graph, it would be difficult for the user to scroll down to see the list of all comments.
+- Therefore pagination is being introduced displaying 3 comments per page.
+######GIF
+
+## Toggle button to display resolved comments.
+- A user can may want to see resolved or ignore them sometimes.
+- Toggling over the button named **Include resolved comments in current page** will help in including and not including the resolved comments on that particular page.
+######GIF
