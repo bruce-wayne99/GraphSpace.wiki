@@ -32,7 +32,7 @@ The reason we have a docker setup is to make it easier for you to run GraphSpace
 
 ## Questions that documentation needs to address
 
-1. How to create a docker build?
-2. What are required code changes to use docker? Explain the purpose of each file added to the code base.
+1. How did you create this docker build?
+2. What are the required code changes to use this docker? Explain the purpose of each file added to the code base.
 3. How can a Django app running in a docker instance interface with Apache?
 4. How can a developer run this docker build on their local machines and test their code changes? Explain the process.
