@@ -33,6 +33,12 @@ The reason we have a docker setup is to make it easier for you to run GraphSpace
 ## Questions that documentation needs to address
 
 1. How did you create this docker build?
+- I have created this docker build with the help of [Dockerfile](https://docs.docker.com/engine/reference/builder/). A Dockerfile is a text file that has a series of instructions on how to build your image. It supports a simple set of commands that we can use in our Dockerfile.
+- On a whole, a Dockerfile helps in building an image with packages installed inside it, here I have used the Dockerfile to install all the necessary dependencies and packages to run GraphSpace.  
+ - For packages such as redis, elasticsearch we have to configure them first before using. So, we keep a set of configuration files and copy them to the necessary locations for updating the configuration once the image is built successfully.
+- I have included a script which runs once the image has been built successfully which copies the necessary configuration files, creates database and starts the GraphSpace server.
+- Finally we have to forward the port to our local machine on which the docker container is running so that we can use the application in our browser on localhost.
+- I have used [Docker Compose](https://docs.docker.com/compose/) to integrate the process of building the image, configuring the installed packages, running the GraphSpace server and forwarding the port.
 2. What are the required code changes to use this docker? Explain the purpose of each file added to the code base.
 3. How can a Django app running in a docker instance interface with Apache?
 4. How can a developer run this docker build on their local machines and test their code changes? Explain the process.
