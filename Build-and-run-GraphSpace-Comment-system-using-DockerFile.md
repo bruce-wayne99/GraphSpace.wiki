@@ -35,10 +35,17 @@ The reason we have a docker setup is to make it easier for you to run GraphSpace
 1. How did you create this docker build?
 - I have created this docker build with the help of [Dockerfile](https://docs.docker.com/engine/reference/builder/). A Dockerfile is a text file that has a series of instructions on how to build your image. It supports a simple set of commands that we can use in our Dockerfile.
 - On a whole, a Dockerfile helps in building an image with packages installed inside it, here I have used the Dockerfile to install all the necessary dependencies and packages to run GraphSpace.  
- - For packages such as redis, elasticsearch we have to configure them first before using. So, we keep a set of configuration files and copy them to the necessary locations for updating the configuration once the image is built successfully.
-- I have included a script which runs once the image has been built successfully which copies the necessary configuration files, creates database and starts the GraphSpace server.
+ - For packages such as redis, elasticsearch we have to configure them first before using. So, we keep a set of configuration [files](https://github.com/bruce-wayne99/GraphSpace/tree/comment-system/docker_config) and copy them to the necessary locations for updating the configuration once the image is built successfully.
+- I have included a script which runs once the image has been built successfully which copies the necessary configuration [files](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/docker_config/docker_command.sh), creates database and starts the GraphSpace server.
 - Finally we have to forward the port to our local machine on which the docker container is running so that we can use the application in our browser on localhost.
 - I have used [Docker Compose](https://docs.docker.com/compose/) to integrate the process of building the image, configuring the installed packages, running the GraphSpace server and forwarding the port.
 2. What are the required code changes to use this docker? Explain the purpose of each file added to the code base.
+- Some of the files added/modified while setting up GraphSpace using docker are as follows:
+    1. [docker.py](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/graphspace/settings/docker.py): The Django server is ran using this settings file inside the docker container. Since we have to create a database with credentials, this file is a copy of normal Django settings file with edited database credentials.
+    2. [redis.conf](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/docker_config/redis/redis.conf): This file is necessary for loading the Redis configuration (port number, hostname to run on etc)
+    3. [elasticsearch.yml](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/docker_config/elasticsearch/elasticsearch.yml): Similar to redis this file is necessary for loading the Elasticsearch configuration (cluster and node name etc).
+    4. [docker_command.sh](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/docker_config/docker_command.sh): This script runs while the image is build which copies the configuration files and starts the Django server.
+    5. [Dockerfile](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/Dockerfile): This file is used to build the graphspace docker image which is build on an ubuntu:16.04 base image. It contains a list of commands for installing all the dependencies for GraphSpace.
+    6. [docker-compose.yml](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/docker-compose.yml): Helps in integrating the whole process of building the docker image, running the docker_command.sh script and forwarding the port.
 3. How can a Django app running in a docker instance interface with Apache?
 4. How can a developer run this docker build on their local machines and test their code changes? Explain the process.
