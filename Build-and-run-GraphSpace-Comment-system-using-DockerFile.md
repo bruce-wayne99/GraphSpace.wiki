@@ -46,6 +46,6 @@ The reason we have a docker setup is to make it easier for you to run GraphSpace
     3. [elasticsearch.yml](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/docker_config/elasticsearch/elasticsearch.yml): Similar to redis this file is necessary for loading the Elasticsearch configuration (cluster and node name etc).
     4. [docker_command.sh](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/docker_config/docker_command.sh): This script runs while the image is build which copies the configuration files and starts the Django server.
     5. [Dockerfile](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/Dockerfile): This file is used to build the graphspace docker image which is build on an ubuntu:16.04 base image. It contains a list of commands for installing all the dependencies for GraphSpace.
-    6. [docker-compose.yml](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/docker-compose.yml): Helps in integrating the whole process of building the docker image, running the docker_command.sh script and forwarding the port.
+    6. [docker-compose.yml](https://github.com/bruce-wayne99/GraphSpace/blob/comment-system/docker-compose.yml): Helps in integrating the whole process of building the docker image, running the `docker_command.sh` script and forwarding the port.
 3. How can a Django app running in a docker instance interface with Apache?
 4. How can a developer run this docker build on their local machines and test their code changes? Explain the process.
